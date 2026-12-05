@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #FAF7F2;
+    color: #1F2933;
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+@keyframes pulse-border-light {
+  0%, 100% {
+    border-color: #C84B31;
+    box-shadow: 0 0 20px rgba(200, 75, 49, 0.22);
+  }
+  50% {
+    border-color: #F87171;
+    box-shadow: 0 0 8px rgba(200, 75, 49, 0.1);
+  }
+}
+
+.animate-pulse-border {
+  animation: pulse-border-light 1.8s infinite ease-in-out;
+}

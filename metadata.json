@@ -1,0 +1,6 @@
+{
+  "name": "TrustGuard",
+  "description": "Panic-proof AI defense against Digital Arrest and voice-clone scams for elderly parents and families.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
